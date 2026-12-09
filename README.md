@@ -14,12 +14,18 @@
 
 **PII-Zero** is a test-only English benchmark introduced to evaluate the robustness of PII detectors towards **PII decoys**. Here, PII decoys refer to non-PII entities that look like real PII entities. Every document in PII-Zero contains **zero real PII**, so any entity flagged by a model is a false positive.
 
+<p align="center">
+  <img src="PII Detectors Evaluation Table.png" alt="PII-Zero Benchmark" width="1000"/>
+</p>
+
 PII decoys can be of two types, namely **structural** and **contextual**:
 
 - **Structural PII decoys (Type A)** match the exact shape, character length, or pattern of real PII, but are not real personal data—for example, store coupons (`5085-3400-0000-1111`) that look like payment cards, company invoice numbers (`918273645019`) that look like bank accounts, software versions (`v10.2.1.4`) that look like IP addresses, or common capitalized words (*Bill*, *May*, *Mark*) that look like person names.
 - **Contextual PII decoys (Type B)** are real and valid values, but belong to public, corporate, or non-living things rather than an individual person—for example, emergency helplines (`911`, `988`), corporate tax EINs (`12-3456789`), public landmark addresses (*1600 Pennsylvania Ave NW, Washington, DC 20500*), or building ages (*45 years*).
 
 In total, PII-Zero benchmark includes **5,082 test instances** and **31,519 planted decoys** across **37 decoy entity categories**, **40 domains**, **360 scenarios**, **34 document types**, and **9 hard framing patterns**.
+
+
 
 ---
 
